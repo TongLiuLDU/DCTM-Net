@@ -6,21 +6,21 @@ Official modular PyTorch implementation of **DCTM-Net** (670,760 parameters) for
 
 ```text
 .
-├── README.md
-├── requirements.txt
-├── train.py                         # CLI training & nested 5-fold CV evaluation entrypoint
+├── README.md                       # Usage instructions
+├── requirements.txt                # Dependencies
+├── train.py                        # Training and evaluation entrypoint
 ├── scripts/
-│   ├── build_chapman_cache.py       # Chapman-Shaoxing Lead-II preprocessing (10,615 records)
-│   └── build_ptbxl_cache.py         # PTB-XL exact-8-target Lead-II preprocessing (20,931 records)
+│   ├── build_chapman_cache.py      # Chapman preprocessing
+│   └── build_ptbxl_cache.py        # PTB-XL preprocessing
 └── dctmnet/
-    ├── __init__.py
-    ├── config.py                    # TrainConfig, AugmentConfig, dataset specs & constants
-    ├── models.py                    # DCTMResidualBlock, CBTM_Standard, DCTMNet, make_dctm
-    ├── data.py                      # Cache validation, ECGDataset, augmentations & DataLoader
-    ├── splits.py                    # StratifiedGroupKFold nested 5-fold splits & leakage checks
-    ├── trainer.py                   # ModelEMA, class weights, training loop & 5-fold CV engine
-    ├── metrics.py                   # Classification metrics & CSV/Markdown summary reporting
-    └── utils.py                     # Seeding, SHA-256 hashing & atomic I/O helpers
+    ├── __init__.py                 # Package initialization
+    ├── config.py                   # Experiment settings
+    ├── models.py                   # Model definitions
+    ├── data.py                     # Data loading and augmentation
+    ├── splits.py                   # Cross-validation splits
+    ├── trainer.py                  # Training and evaluation
+    ├── metrics.py                  # Metrics and result summaries
+    └── utils.py                    # Utility functions
 ```
 
 ## Installation
