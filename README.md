@@ -1,4 +1,4 @@
-# DCTM-Net: Differential Cross-Branch Temporal Mixing Network
+# DCTM-Net: Single-Lead Arrhythmia Classification Integrating Differential Dynamics and Cross-Branch Temporal Mixing
 
 Official modular PyTorch implementation of **DCTM-Net** (670,760 parameters) for single-lead (Lead II) 8-class ECG rhythm classification on Chapman–Shaoxing (10,615 records) and PTB-XL (20,931 records / 18,226 patients).
 
